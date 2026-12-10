@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Angielski Unit 10 Sport – sprawdzian</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F5FA; --grid:#E0E7F2; --ink:#16213A; --muted:#56627A; --line:#CBD5E6; --surface:#FFFFFF; --soft:#E8EEF8;
+  --accent:#2457C5; --accent-ink:#FFFFFF; --ok:#1C7F54; --okbg:#E2F3EA; --bad:#C0284E; --badbg:#FBE5EB; --warn:#9A6700; --warnbg:#FFF4D6;
+  --sel:#2F5BD3; --selbg:#E6EDFF;
+  --shadow:0 1px 2px rgba(22,33,58,.06),0 6px 18px rgba(22,33,58,.06);
+  --fh:"Bricolage Grotesque","Segoe UI",system-ui,-apple-system,sans-serif;
+  --fb:"Atkinson Hyperlegible","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0F1420; --grid:#171E2E; --ink:#E6ECF7; --muted:#9CA9C2; --line:#2A3550; --surface:#151C2B; --soft:#1C2539;
+    --accent:#7FA6FF; --accent-ink:#0F1420; --ok:#55D197; --okbg:#10362A; --bad:#FF7C9C; --badbg:#3C1628; --warn:#FFD36B; --warnbg:#3A3116;
+    --sel:#8FB0FF; --selbg:#1C2847; --shadow:0 1px 2px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; min-height:100vh; color:var(--ink); font:18px/1.5 var(--fb); background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px); background-size:24px 24px}
+.wrap{max-width:660px; margin:0 auto; padding:max(16px,env(safe-area-inset-top)) 16px max(90px,calc(env(safe-area-inset-bottom) + 80px))}
+h1,h2{font-family:var(--fh); line-height:1.12; margin:0}
+h1{font-size:clamp(26px,7vw,36px); font-weight:800; letter-spacing:-.02em}
+h2{font-size:21px; font-weight:800; margin:18px 0 8px}
+p{margin:0 0 .6em}
+button{font:inherit; color:inherit; cursor:pointer; touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+.muted{color:var(--muted)} .small{font-size:15px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:16px; box-shadow:var(--shadow); margin-bottom:12px}
+.btn{border:2px solid var(--ink); background:transparent; border-radius:12px; padding:9px 16px; font:800 16px var(--fh)}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+.btn.wide{width:100%; padding:13px}
+.row{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+.big{display:flex; gap:12px; align-items:center; text-align:left; width:100%; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:13px 15px; box-shadow:var(--shadow); margin-bottom:10px}
+.big .i{font-size:28px; width:38px; text-align:center; flex:none}
+.big .x{flex:1; min-width:0}
+.big .t{font:800 18px var(--fh); display:block}
+.big .d{color:var(--muted); font-size:14px; line-height:1.35; display:block}
+.big.dark{background:var(--accent); color:var(--accent-ink); border-color:var(--accent)}
+.big.dark .d{color:var(--accent-ink); opacity:.85}
+.big.trap{border:2px solid #E0A800}
+.big.done{border:2px solid var(--ok)}
+.bar{height:7px; background:var(--soft); border-radius:6px; overflow:hidden; margin-top:6px}
+.bar span{display:block; height:100%; background:var(--ok); border-radius:6px}
+.top{display:flex; align-items:center; gap:10px; margin-bottom:12px}
+.back{border:1px solid var(--line); background:var(--surface); width:44px; height:44px; border-radius:50%; font-size:20px; flex:none; box-shadow:var(--shadow)}
+.prog{height:10px; background:var(--soft); border-radius:6px; overflow:hidden; margin-bottom:12px}
+.prog span{display:block; height:100%; background:var(--accent); transition:width .25s}
+.q{background:var(--surface); border:2px solid var(--line); border-radius:20px; padding:16px; box-shadow:var(--shadow)}
+.q.ok{border-color:var(--ok)} .q.bad{border-color:var(--bad)}
+.qlab{font:700 13px var(--fh); color:var(--muted); display:flex; justify-content:space-between; gap:8px}
+.dots{letter-spacing:2px; color:var(--ok); font-size:15px}
+.qt{font:800 22px/1.3 var(--fh); margin:6px 0 12px}
+.qt .en{color:var(--sel)}
+.chip{display:inline-block; background:var(--warnbg); color:var(--warn); border-radius:9px; padding:2px 10px; font:700 15px var(--fh); margin:-4px 0 12px}
+.opts{display:grid; gap:8px}
+.opt{text-align:left; border:2px solid var(--line); background:var(--surface); border-radius:12px; padding:12px 14px; line-height:1.35; font-weight:700}
+.opt.ok{border-color:var(--ok); background:var(--okbg)} .opt.no{border-color:var(--bad); background:var(--badbg)}
+.tin{width:100%; font:700 21px var(--fb); padding:12px 14px; border:2px solid var(--line); border-radius:12px; background:var(--surface); color:var(--ink)}
+.tin:focus{outline:none; border-color:var(--sel)}
+.tin.ok{border-color:var(--ok); background:var(--okbg)} .tin.bad{border-color:var(--bad); background:var(--badbg)}
+.why{margin-top:12px; border-radius:14px; padding:12px 14px}
+.why.ok{background:var(--okbg)} .why.bad{background:var(--badbg)} .why.almost{background:var(--warnbg)}
+.why .h{font:800 18px var(--fh)}
+.why .w{margin-top:4px; font-size:16px}
+.ans{font:800 20px var(--fh)}
+.say{border:1px solid var(--line); background:var(--surface); border-radius:10px; padding:2px 10px; font-size:16px; margin-left:6px; vertical-align:2px}
+.score{font:800 56px/1 var(--fh)}
+.err{border-top:1px solid var(--line); padding:9px 0; font-size:16px}
+.err .you{color:var(--bad); text-decoration:line-through}
+.err .good{color:var(--ok); font-weight:800}
+table.list{width:100%; border-collapse:collapse; font-size:16px}
+table.list td{border-top:1px solid var(--line); padding:6px 4px; vertical-align:top}
+table.list td:first-child{font-weight:800; width:48%}
+.st{font-size:13px; white-space:nowrap}
+details summary{cursor:pointer; color:var(--muted); font-size:15px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+/* ============ SŁÓWKA (Unit 10 Sport, Wordlist str. 33) ============
+   [kategoria, angielski (nawias = część opcjonalna, „a / b” = warianty), polski, opcje]
+   opcje: alt – inne dobre odpowiedzi, ppl – polecenie PL→EN zamiast polskiego, noEp – bez pytania EN→PL,
+          wn – komentarze do typowych złych odpowiedzi */
+const CATS={
+  sport:['🏅','Sport – dyscypliny'],
+  sprzet:['🎾','Sprzęt sportowy'],
+  obiekty:['🏟️','Obiekty sportowe'],
+  ludzie:['🏃','Sportowcy'],
+  trening:['📣','Trening i zawody'],
+  reading:['📖','Reading (str. 26)'],
+  listening:['🎧','Listening (str. 30)'],
+  other:['🧩','Other words'],
+  pulapki:['⚠️','Pułapki i zdania']
+};
+const W=[
+ ['sport','athletics','lekkoatletyka'],
+ ['sport','baseball','baseball',{noEp:1}],
+ ['sport','boxing','boks'],
+ ['sport','canoeing','kajakarstwo'],
+ ['sport','climbing','wspinaczka'],
+ ['sport','cricket','krykiet'],
+ ['sport','cycling','kolarstwo'],
+ ['sport','diving','nurkowanie'],
+ ['sport','football','piłka nożna'],
+ ['sport','golf','golf',{noEp:1}],
+ ['sport','gymnastics','gimnastyka'],
+ ['sport','horse-riding','jazda konna, jeździectwo'],
+ ['sport','ice hockey','hokej na lodzie'],
+ ['sport','ice-skating','łyżwiarstwo'],
+ ['sport','rollerblading','jazda na łyżworolkach'],
+ ['sport','rugby','rugby',{noEp:1}],
+ ['sport','running','bieganie'],
+ ['sport','skateboarding','jazda na deskorolce'],
+ ['sport','skiing','narciarstwo',{wn:{sking:'Dwa „i”: ski + ing = skiing.'}}],
+ ['sport','snowboarding','jazda na snowboardzie'],
+ ['sport','squash','squash',{noEp:1}],
+ ['sport','surfing','surfing',{noEp:1}],
+ ['sport','swimming','pływanie',{wn:{swiming:'Podwójne „m”: swim → swimming.'}}],
+ ['sport','table tennis','tenis stołowy'],
+ ['sport','tennis','tenis ziemny',{wn:{tenis:'Po angielsku dwa „n”: tennis.'}}],
+ ['sport','(beach) volleyball','siatkówka (plażowa)'],
+ ['sport','weightlifting','podnoszenie ciężarów'],
+ ['sport','wrestling','zapasy'],
+
+ ['sprzet','ball','piłka'],
+ ['sprzet','bat','kij (do baseballa, krykieta)'],
+ ['sprzet','board','deska'],
+ ['sprzet','boots','buty (np. korki)',{alt:['football boots']}],
+ ['sprzet','club','kij golfowy',{alt:['golf club']}],
+ ['sprzet','costume / trunks','strój kąpielowy / kąpielówki',{alt:['swimming costume','swimming trunks','swimsuit']}],
+ ['sprzet','goal','bramka'],
+ ['sprzet','goggles','gogle, okulary ochronne'],
+ ['sprzet','helmet','kask'],
+ ['sprzet','net','siatka, kosz (w koszykówce)'],
+ ['sprzet','racket','rakieta',{alt:['racquet']}],
+ ['sprzet','skis','narty'],
+ ['sprzet','strip','strój sportowca',{alt:['kit']}],
+ ['sprzet','wetsuit','pianka do nurkowania'],
+
+ ['obiekty','(athletics / sports) stadium','stadion lekkoatletyczny / sportowy'],
+ ['obiekty','(boxing) ring','ring (bokserski)',{noEp:1}],
+ ['obiekty','(dry) (ski) slope','(sztuczny) stok narciarski'],
+ ['obiekty','(football / rugby) pitch','boisko do piłki nożnej / rugby'],
+ ['obiekty','(health and fitness / sports) centre','klub fitness / sportowy',{alt:['sports center','center'],wn:{center:'W brytyjskim podręczniku: centre.'}}],
+ ['obiekty','(ice-skating) rink','lodowisko',{alt:['ice rink','skating rink']}],
+ ['obiekty','(Olympic-size) (swimming) pool','basen (olimpijski / pływacki)'],
+ ['obiekty','tennis / basketball court','kort tenisowy / boisko do koszykówki',{alt:['court']}],
+
+ ['ludzie','athlete','lekkoatleta'],
+ ['ludzie','boxer','bokser'],
+ ['ludzie','cyclist','kolarz'],
+ ['ludzie','diver','nurek'],
+ ['ludzie','footballer','piłkarz',{alt:['football player']}],
+ ['ludzie','gymnast','gimnastyk'],
+ ['ludzie','runner','biegacz'],
+ ['ludzie','swimmer','pływak',{wn:{swimer:'Podwójne „m”: swimmer.'}}],
+ ['ludzie','weightlifter','sztangista'],
+
+ ['trening','athletic','wysportowany',{wn:{athlete:'athlete to osoba (lekkoatleta). Wysportowany → athletic.',athletics:'athletics to dyscyplina. Wysportowany → athletic.'}}],
+ ['trening','beat','pokonać, wygrać z kimś'],
+ ['trening','captain','kapitan'],
+ ['trening','catch','złapać'],
+ ['trening','champion','mistrz'],
+ ['trening','cheer','wiwatować, wznosić okrzyki'],
+ ['trening','coach','trener (np. drużyny)',{alt:['trainer']}],
+ ['trening','compete','konkurować'],
+ ['trening','draw','zremisować, remis'],
+ ['trening','enter','brać udział (w zawodach)'],
+ ['trening','hit','uderzyć'],
+ ['trening','join','przyłączyć się'],
+ ['trening','kick','kopnąć'],
+ ['trening','lose','przegrać',{wn:{loose:'loose = luźny. Przegrać → lose (jedno „o”).'}}],
+ ['trening','miss','chybić, nie trafić'],
+ ['trening','player','gracz'],
+ ['trening','position','pozycja'],
+ ['trening','practise','ćwiczyć',{wn:{practice:'W brytyjskim angielskim czasownik pisze się practise (practice to rzeczownik).'}}],
+ ['trening','score goals','strzelać gole',{alt:['score a goal','score']}],
+ ['trening','support','kibicować'],
+ ['trening','team','zespół, drużyna'],
+ ['trening','throw','rzucać'],
+ ['trening','train','trenować'],
+ ['trening','trainer','instruktor, trener (osobisty)',{alt:['coach']}],
+ ['trening','win','wygrywać'],
+
+ ['reading','tournament','turniej'],
+ ['reading','professional athlete','zawodowy sportowiec'],
+ ['reading','supporter','kibic',{alt:['fan']}],
+ ['reading','referee','sędzia (np. w piłce nożnej)',{wn:{judge:'judge = sędzia w sądzie lub w jury. Na boisku → referee.'}}],
+
+ ['listening','get muddy','pobrudzić się błotem'],
+ ['listening','kit','komplet, zestaw (strój)',{alt:['strip']}],
+ ['listening','lap','okrążenie (np. wokół stadionu)'],
+ ['listening','protect','chronić'],
+ ['listening','trip','potknąć się'],
+
+ ['other','break a record','pobić rekord',{alt:['break the record','break records']}],
+ ['other','bronze medal','brązowy medal',{alt:['a bronze medal']}],
+ ['other','come second','zająć drugie miejsce'],
+ ['other','crash into sb','wpaść na kogoś',{alt:['crash into','crash into somebody','crash into someone']}],
+ ['other','focused','skoncentrowany, skupiony',{alt:['focussed']}],
+ ['other','get hurt','zranić się'],
+ ['other','highlight','ważny moment'],
+ ['other','incredible','niezwykły'],
+ ['other','involve','obejmować'],
+ ['other','opponent','przeciwnik',{wn:{oponent:'Podwójne „p”: opponent.'}}],
+ ['other','penalty','kara, punkty karne, karny'],
+ ['other','record holder','rekordzista'],
+ ['other','rule','reguła, zasada (gry)'],
+ ['other','sports camp','obóz sportowy'],
+ ['other','stage','etap'],
+ ['other','tactics','taktyka'],
+ ['other','take turns','zmieniać się (kolejno)'],
+];
+/* te same lub bardzo bliskie znaczenia – nie stawiaj ich obok siebie w pytaniu z wyborem */
+const SAME=[['coach','trainer'],['win','beat'],['train','practise'],['kit','strip'],['support','cheer']];
+
+/* sport → osoba / miejsce / sprzęt */
+const PERS=[['athletics','athlete'],['boxing','boxer'],['cycling','cyclist'],['diving','diver'],['football','footballer',['football player']],['gymnastics','gymnast'],['running','runner'],['swimming','swimmer'],['weightlifting','weightlifter']];
+const PLACE=[
+ ['tennis','tennis / basketball court',['court','tennis court'],'court (tennis court)'],
+ ['basketball','tennis / basketball court',['court','basketball court'],'court (basketball court) – nie pitch!'],
+ ['football','(football / rugby) pitch',['pitch','football pitch'],'pitch (football pitch)'],
+ ['rugby','(football / rugby) pitch',['pitch','rugby pitch'],'pitch (rugby pitch)'],
+ ['boxing','(boxing) ring',['ring','boxing ring'],'ring (boxing ring)'],
+ ['ice-skating','(ice-skating) rink',['rink','ice-skating rink','ice rink','skating rink'],'rink (ice-skating rink)'],
+ ['skiing','(dry) (ski) slope',['slope','ski slope','dry slope','dry ski slope'],'slope (ski slope)'],
+ ['swimming','(Olympic-size) (swimming) pool',['pool','swimming pool','olympic-size pool','olympic-size swimming pool'],'pool (swimming pool)'],
+ ['athletics','(athletics / sports) stadium',['stadium','athletics stadium'],'stadium (athletics stadium)'],
+];
+const EQUIP=[
+ ['swimming',['goggles','costume','trunks','swimming costume','swimming trunks','swimsuit'],'goggles, costume / trunks'],
+ ['tennis',['racket','racquet','ball','net'],'racket (też: ball, net)'],
+ ['golf',['club','golf club','ball'],'club (też: ball)'],
+ ['baseball',['bat','ball','helmet'],'bat (też: ball, helmet)'],
+ ['skiing',['skis','goggles','helmet','boots','ski boots'],'skis (też: goggles, helmet, boots)'],
+ ['surfing',['board','surfboard','wetsuit'],'board (też: wetsuit)'],
+ ['diving',['wetsuit','goggles'],'wetsuit (też: goggles)'],
+ ['football',['ball','boots','football boots','strip','kit','goal'],'ball, boots (też: strip, goal)'],
+ ['cycling',['helmet'],'helmet'],
+ ['snowboarding',['board','snowboard','helmet','goggles','boots'],'board (też: helmet, goggles, boots)'],
+];
+
+/* pułapki i zdania: [zdanie, dobre odpowiedzi, podpowiedź pod zdaniem, wyjaśnienie, komentarze do złych odpowiedzi] */
+const PLC='court / pitch / rink / ring / slope';
+const AAA='athlete / athletic / athletics';
+const T=[
+ ['Poland ___ Germany 2–1 yesterday.',['beat'],'beat / win','Pokonać KOGOŚ (przeciwnika) = beat. Czas przeszły: beat – beat – beaten.',{won:'win łączy się z meczem lub nagrodą (win the match). Przeciwnika się pokonuje: beat Germany.',win:'win + mecz/nagroda. Tu jest przeciwnik → beat.',beated:'beat jest nieregularny: beat – beat – beaten.'}],
+ ['Who ___ the match yesterday?',['won'],'beat / win','Wygrać mecz lub nagrodę = win. Czas przeszły: win – won – won.',{beat:'beat + przeciwnik (beat Germany). Mecz się wygrywa: win → won.',win:'yesterday → czas przeszły: won.',winned:'win jest nieregularny: win – won – won.',wins:'yesterday → czas przeszły: won.'}],
+ ['We ___ 0–3 last Saturday.',['lost'],'lose / miss','Przegrać mecz = lose. Czas przeszły: lose – lost – lost.',{missed:'miss = chybić, nie trafić. Przegrać → lose → lost.',lose:'last Saturday → czas przeszły: lost.',losed:'lose jest nieregularny: lose – lost – lost.',loose:'loose = luźny. Przegrać: lose → lost.',loosed:'lose – lost – lost (loose = luźny).'}],
+ ['He kicked the ball but ___ the goal.',['missed'],'lose / miss','Nie trafić = miss. kicked → czas przeszły: missed.',{lost:'lose = przegrać. Nie trafić → miss → missed.',miss:'kicked jest w przeszłym → missed.'}],
+ ['I want to ___ the school football team.',['join'],'join / enter','Dołączyć do drużyny, klubu = join.',{enter:'enter = zgłosić się do zawodów lub wyścigu. Do drużyny → join.'}],
+ ["Why don't you ___ the 100-metre race?",['enter'],'join / enter','Zgłosić się do zawodów, wyścigu = enter.',{join:'join = dołączyć do drużyny lub klubu. Do zawodów → enter.'}],
+ ['Who do you ___, Legia or Lech?',['support'],'support / cheer','Kibicować drużynie (być jej kibicem) = support.',{cheer:'cheer = wiwatować, krzyczeć z radości. Kibicować drużynie → support.'}],
+ ['The fans ___ when we scored.',['cheered'],'support / cheer','Wiwatować = cheer. scored → czas przeszły: cheered.',{supported:'support = kibicować drużynie. Wiwatowali, krzyczeli → cheered.',cheer:'scored jest w przeszłym → cheered.'}],
+ ['The ___ gave a penalty.',['referee'],'coach / referee','Sędzia na boisku = referee – to on daje karnego.',{coach:'coach = trener. Karnego daje sędzia → referee.',judge:'judge = sędzia w sądzie lub w jury. Na boisku → referee.',trainer:'trainer = trener. Karnego daje sędzia → referee.'}],
+ ['Our ___ makes us run ten laps.',['coach','trainer'],'coach / referee','Trener = coach (może być też trainer).',{referee:'referee = sędzia. Trener → coach.'}],
+ ['Usain Bolt is a famous ___.',['athlete'],AAA,'athlete = lekkoatleta, sportowiec – OSOBA.',{athletic:'athletic = wysportowany (przymiotnik). Osoba → athlete.',athletics:'athletics = lekkoatletyka (dyscyplina). Osoba → athlete.'}],
+ ["My sister is very ___ – she's fit and does sport every day.",['athletic'],AAA,'athletic = wysportowany – PRZYMIOTNIK (jaka jest?).',{athlete:'athlete = osoba. Jaka jest? → athletic.',athletics:'athletics = dyscyplina. Jaka jest? → athletic.'}],
+ ['Running, jumping and throwing are all part of ___.',['athletics'],AAA,'athletics = lekkoatletyka – DYSCYPLINA.',{athlete:'athlete = osoba. Dyscyplina → athletics.',athletic:'athletic = wysportowany. Dyscyplina → athletics.'}],
+ ['They play tennis on a ___.',['court','tennis court'],PLC,'Tenis i koszykówka → court.',{pitch:'pitch = boisko do piłki nożnej i rugby. Tenis → court.'}],
+ ['They play basketball on a ___.',['court','basketball court'],PLC,'Koszykówka (tak jak tenis) → court.',{pitch:'pitch = boisko do piłki nożnej i rugby. Koszykówka → court.'}],
+ ['Footballers play on a ___.',['pitch','football pitch'],PLC,'Piłka nożna i rugby → pitch.',{court:'court = kort/boisko do tenisa i koszykówki. Piłka nożna → pitch.'}],
+ ['We went ice-skating at the ___.',['rink','ice-skating rink','ice rink','skating rink'],PLC,'Lodowisko → rink.',{ring:'ring = ring bokserski. Lodowisko → rink (z „k”).'}],
+ ['Two boxers are fighting in the ___.',['ring','boxing ring'],PLC,'Boks → ring.',{rink:'rink = lodowisko. Boks → ring (z „g”).'}],
+ ['The skiers raced down the ___.',['slope','ski slope'],PLC,'Narty → slope (stok).'],
+ ['<span class="en">draw</span> → czas przeszły?',['drew'],null,'draw – drew – drawn (zremisować).',{drawed:'draw jest nieregularny: draw – drew – drawn.'}],
+ ['<span class="en">win</span> → czas przeszły?',['won'],null,'win – won – won (wygrać).',{winned:'win jest nieregularny: win – won – won.'}],
+ ['<span class="en">lose</span> → czas przeszły?',['lost'],null,'lose – lost – lost (przegrać).',{losed:'lose jest nieregularny: lose – lost – lost.'}],
+ ['<span class="en">beat</span> → czas przeszły?',['beat'],null,'beat – beat – beaten (pokonać). Czas przeszły wygląda tak samo!',{beated:'beat jest nieregularny: beat – beat – beaten.',beaten:'beaten to 3. forma. Czas przeszły (2. forma): beat.'}],
+ ['<span class="en">throw</span> → czas przeszły?',['threw'],null,'throw – threw – thrown (rzucać).',{throwed:'throw jest nieregularny: throw – threw – thrown.',thrown:'thrown to 3. forma. Czas przeszły: threw.'}],
+ ['<span class="en">catch</span> → czas przeszły?',['caught'],null,'catch – caught – caught (łapać).',{catched:'catch jest nieregularny: catch – caught – caught.'}],
+ ['<span class="en">hit</span> → czas przeszły?',['hit'],null,'hit – hit – hit (uderzyć). Wszystkie trzy formy takie same!',{hitted:'hit jest nieregularny: hit – hit – hit.'}],
+ ['Our team ___ 1–1 with Cracovia.',['drew'],'(zremisowała)','draw – drew – drawn = zremisować.',{draw:'To już się stało → czas przeszły: drew.',drawed:'draw jest nieregularny: drew.',draws:'1–1 to wynik meczu, który się odbył → drew.'}],
+ ['In football, players ___ goals by kicking the ball.',['score'],'(strzelają)','score goals = strzelać gole.',{scores:'players (oni) → score, bez -s.',shoot:'shoot = strzelać (z broni, na bramkę). Gole się „zdobywa”: score goals.'}],
+ ["If a player from the other team ___ the ball, you're out.",['catches'],'(złapie)','a player = on → catch + es = catches.',{catch:'a player (on) → dodaj -es: catches.',catchs:'Po -ch dodajemy -es: catches.',caught:'Zdanie z if o zasadzie gry → czas teraźniejszy: catches.'}],
+ ['She ___ the world record at the Olympics.',['broke'],'(pobiła)','break a record = pobić rekord; break – broke – broken.',{break:'Już się stało → czas przeszły: broke.',breaked:'break jest nieregularny: broke.',beat:'Rekord się „łamie”: break a record → broke.'}],
+ ['He came ___ and won a silver medal.',['second'],'(drugi)','come second = zająć drugie miejsce.'],
+ ['Swimmers wear ___ to protect their eyes.',['goggles'],'(okulary)','goggles = gogle, okulary (np. pływackie).',{glasses:'glasses = zwykłe okulary. Do pływania → goggles.'}],
+ ['The runners did ten ___ around the stadium.',['laps'],'(okrążeń)','lap = okrążenie; ten → liczba mnoga: laps.',{lap:'ten (dziesięć) → liczba mnoga: laps.'}],
+ ['Be careful or you will get ___!',['hurt'],'(ranny)','get hurt = zranić się.'],
+ ['In this game the players ___ turns to throw the ball.',['take'],'(zmieniają się)','take turns = zmieniać się (kolejno).',{change:'Po angielsku: take turns.'}],
+ ['It rained, so we all got ___ on the pitch.',['muddy'],'(ubłoceni)','get muddy = pobrudzić się błotem.'],
+ ['The ___ of the team wears an armband.',['captain'],'(kapitan)','captain = kapitan.',{capitan:'Po angielsku: captain (a-i).',kapitan:'Po angielsku: captain.'}],
+];
+
+/* ============ BUDOWA PYTAŃ ============ */
+function expand(p){
+  const toks=[]; const re=/\(([^)]*)\)|\S+/g; let m, alt=false;
+  while((m=re.exec(p))){
+    if(m[1]!==undefined){toks.push({o:1,a:m[1].split('/').map(s=>s.trim())});continue;}
+    if(m[0]==='/'){alt=true;continue;}
+    if(alt){toks[toks.length-1].a.push(m[0]);alt=false;continue;}
+    toks.push({o:0,a:[m[0]]});
+  }
+  let out=[''];
+  for(const t of toks){const n=[];for(const s of out){if(t.o)n.push(s);for(const a of t.a)n.push((s+' '+a).trim());}out=n;}
+  return [...new Set(out.map(x=>x.replace(/\s+/g,' ').trim()))].filter(Boolean);
+}
+const WORDS=W.map(([cat,en,pl,o={}])=>{const acc=[...expand(en),...(o.alt||[])];return {cat,en,pl,o,acc,key:expand(en)[0]};});
+const KEYOF={}; WORDS.forEach(w=>KEYOF[w.en]=w.key);
+const Q=[];
+WORDS.forEach(w=>{
+  Q.push({id:'pe:'+w.key,cat:w.cat,w:w.key,t:'pe',lab:'Polski → angielski (wpisz)',q:w.o.ppl||w.pl,acc:w.acc,show:w.en,wn:w.o.wn});
+  if(!w.o.noEp) Q.push({id:'ep:'+w.key,cat:w.cat,w:w.key,t:'ep',lab:'Co to znaczy?',q:w.en,ans:w.pl});
+});
+PERS.forEach(([s,p,alt])=>Q.push({id:'os:'+s,cat:'ludzie',w:p,t:'as',lab:'Sport → osoba (wpisz)',q:`<span class="en">${s}</span> → kto to uprawia?`,acc:[p,...(alt||[])],show:p}));
+PLACE.forEach(([s,en,acc,show])=>Q.push({id:'pl:'+s,cat:'obiekty',w:KEYOF[en],t:'as',lab:'Sport → miejsce (wpisz)',q:`Gdzie się uprawia <span class="en">${s}</span>?`,acc,show,
+  wn:{pitch:'pitch = boisko do piłki nożnej i rugby.',court:'court = kort/boisko do tenisa i koszykówki.',rink:'rink = lodowisko.',ring:'ring = ring bokserski.'}}));
+EQUIP.forEach(([s,acc,show])=>Q.push({id:'eq:'+s,cat:'sprzet',w:'eq:'+s,t:'as',lab:'Sport → sprzęt (wpisz jedną rzecz)',q:`Czego potrzebujesz do: <span class="en">${s}</span>?`,acc,show}));
+T.forEach(([q,acc,chip,note,wn],i)=>Q.push({id:'t:'+i,cat:'pulapki',w:'t:'+i,t:'gap',lab:q.includes('___')?'Uzupełnij lukę (wpisz)':'Forma przeszła (wpisz)',q:q.replace('___','<b>_____</b>'),acc,show:acc[0],chip,note,wn}));
+/* wyjaśnienie z „Wn” dla odpowiedzi PL→EN w kierunku miejsc nie może zaliczać się jako komentarz do dobrej odpowiedzi */
+Q.forEach(q=>{if(q.wn&&q.acc)for(const a of q.acc)delete q.wn[a];});
+const BYID={}; Q.forEach(q=>BYID[q.id]=q);
+/* słownik: angielskie słowo → polskie znaczenie (do podpowiedzi „to jest inne słowo”) */
+const EN2PL={}; WORDS.forEach(w=>w.acc.forEach(a=>{const k=N(a); if(!EN2PL[k]) EN2PL[k]=w.pl;}));
+const POOL=c=>({reading:'other',listening:'other'}[c]||c);
+
+/* ============ SPRAWDZANIE ============ */
+function N(s){return String(s).toLowerCase().replace(/[’‘`´]/g,"'").replace(/[–—‑]/g,'-').replace(/\s*-\s*/g,'-').replace(/[.!?,;]+$/,'').replace(/\s+/g,' ').trim();}
+function H(s){return N(s).replace(/-/g,' ');}
+function osa(a,b){const m=a.length,n=b.length;if(Math.abs(m-n)>1)return 9;const d=[];for(let i=0;i<=m;i++){d[i]=[i];}for(let j=0;j<=n;j++)d[0][j]=j;
+  for(let i=1;i<=m;i++)for(let j=1;j<=n;j++){const c=a[i-1]===b[j-1]?0:1;d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);
+    if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1);}return d[m][n];}
+function check(q,raw){
+  const a=N(raw); if(!a) return null;
+  const acc=q.acc.map(N);
+  if(acc.includes(a)) return {ok:true};
+  const hi=q.acc.map(H).indexOf(H(a));
+  if(hi>=0) return {ok:true,note:`W podręczniku: <b>${esc(q.acc[hi])}</b> (myślnik/spacja).`};
+  if(q.wn&&q.wn[a]) return {ok:false,msg:q.wn[a]};
+  const near=q.acc.find(v=>N(v).length>=3&&Math.min(osa(N(v),a),osa(H(v),H(a)))<=1);
+  if(near) return {ok:false,almost:true,msg:`Jedna litera nie tak – na sprawdzianie to błąd, więc nie zaliczam.`};
+  if(q.t==='pe'&&EN2PL[a]) return {ok:false,msg:`„${esc(raw.trim())}” to: ${esc(EN2PL[a])}.`};
+  return {ok:false};
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;}
+function mcOptions(q){
+  const w=WORDS.find(x=>x.key===q.w);
+  const bad=new Set([w.key]); SAME.forEach(g=>{if(g.includes(w.key))g.forEach(x=>bad.add(x));});
+  const pool=shuffle(WORDS.filter(x=>POOL(x.cat)===POOL(w.cat)&&!bad.has(x.key)&&x.pl!==w.pl&&!x.o.noEp));
+  return shuffle([w.pl,...pool.slice(0,3).map(x=>x.pl)]);
+}
+
+/* ============ POSTĘP ============ */
+const KIDS={wiktor:'Wiktor',igor:'Igor',zoja:'Zoja'};
+const kid=((new URLSearchParams(location.search).get('dla'))||'wiktor').toLowerCase();
+const KEY='ang-unit10-sport-v1:'+kid;
+let P; try{P=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){P={};}
+P.q=P.q||{}; P.rounds=P.rounds||0;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(P));}catch(e){}}
+const st=id=>P.q[id]||{s:0,n:0,w:0,lw:0};
+const mastered=id=>st(id).s>=2;
+function stats(list){let m=0,e=0,h=0;list.forEach(q=>{const s=st(q.id);if(s.s>=2)m++;else if(s.lw)e++;else if(s.s===1)h++;});return {m,e,h,n:list.length};}
+const ROUND=12;
+function pick(filter){
+  const list=Q.filter(filter);
+  const g=[[],[],[],[]];
+  shuffle(list).forEach(q=>{const s=st(q.id);g[s.s>=2?3:s.lw?0:s.s===1?1:2].push(q);});
+  const out=[],used=new Set();
+  const take=arr=>{for(const q of arr){if(out.length>=ROUND)return;if(used.has(q.w))continue;used.add(q.w);out.push(q);}};
+  take(g[0]);take(g[1]);take(g[2]);
+  if(!out.length) take(g[3]); // wszystko opanowane → powtórka kontrolna
+  return shuffle(out);
+}
+
+/* ============ WIDOKI ============ */
+const app=document.getElementById('app');
+let R=null; // bieżąca runda
+const dots=id=>{const s=Math.min(st(id).s,2);return '●'.repeat(s)+'○'.repeat(2-s);};
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';const v=speechSynthesis.getVoices().find(v=>/en[-_]GB/i.test(v.lang));if(v)u.voice=v;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+const sayBtn=t=>('speechSynthesis' in window)?`<button class="say" data-say="${esc(t)}" aria-label="Wymowa">🔊</button>`:'';
+app.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b){e.preventDefault();speak(b.dataset.say);}});
+
+function home(){
+  R=null;
+  const all=stats(Q), trap=stats(Q.filter(q=>q.cat==='pulapki'));
+  const pct=Math.round(all.m/all.n*100);
+  let h=`<h1>⚽ Unit 10 – Sport</h1>
+  <p class="muted">Cześć, ${KIDS[kid]||kid}! Słówka z Wordlist (str. 33) na sprawdzian.</p>
+  <div class="card"><div class="row" style="justify-content:space-between"><b>Opanowane: ${all.m} z ${all.n}</b><span class="muted small">${pct}%</span></div>
+  <div class="bar"><span style="width:${pct}%"></span></div>
+  <p class="small muted" style="margin:8px 0 0">Pytanie jest opanowane, gdy odpowiesz dobrze <b>2 razy z rzędu</b> (●●) – w kolejnych rundach. Błąd zeruje kropki. Najpierw wracają pytania z błędami.${all.e?` Teraz z błędami: <b>${all.e}</b>.`:''}</p></div>
+  ${all.m===all.n?`<div class="card" style="border:2px solid var(--ok)"><b>✅ Wszystko opanowane!</b> Możesz dalej robić rundy kontrolne.</div>`:''}
+  <button class="big dark" data-go="all"><span class="i">▶</span><span class="x"><span class="t">Runda – wszystko</span><span class="d">${ROUND} pytań ze wszystkich kategorii</span></span></button>
+  <button class="big trap${trap.m===trap.n?' done':''}" data-go="pulapki"><span class="i">⚠️</span><span class="x"><span class="t">Tylko pułapki i zdania</span><span class="d">beat/win, lose/miss, court/pitch, formy przeszłe… · opanowane ${trap.m}/${trap.n}</span><span class="bar"><span style="width:${trap.m/trap.n*100}%"></span></span></span></button>
+  <h2>Kategorie</h2>`;
+  for(const c in CATS){ if(c==='pulapki')continue;
+    const s=stats(Q.filter(q=>q.cat===c));
+    h+=`<button class="big${s.m===s.n?' done':''}" data-go="${c}"><span class="i">${CATS[c][0]}</span><span class="x"><span class="t">${CATS[c][1]}</span><span class="d">opanowane ${s.m}/${s.n}${s.e?` · z błędami ${s.e}`:''}${s.m===s.n?' · ✅':''}</span><span class="bar"><span style="width:${s.m/s.n*100}%"></span></span></span></button>`;
+  }
+  h+=`<button class="big" data-go="list"><span class="i">📋</span><span class="x"><span class="t">Lista słówek</span><span class="d">wszystkie słówka z wymową i stanem ●●</span></span></button>
+  <details style="margin-top:18px"><summary>Zacznij od nowa…</summary><p class="small muted" style="margin-top:8px">Skasuje cały postęp w tym quizie.</p><button class="btn" id="reset">Skasuj postęp</button></details>`;
+  app.innerHTML=h; scrollTo(0,0);
+  app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const g=b.dataset.go;g==='list'?list():start(g);});
+  document.getElementById('reset').onclick=()=>{if(confirm('Na pewno skasować cały postęp?')){P={q:{},rounds:0};save();home();}};
+}
+function filt(g){return g==='all'?()=>true:q=>q.cat===g;}
+function start(g){
+  const qs=pick(filt(g));
+  R={g,qs,i:0,res:[],state:'ask'};
+  ask();
+}
+function head(){
+  const t=R.g==='all'?'Wszystko':CATS[R.g][1];
+  return `<div class="top"><button class="back" id="back" aria-label="Menu">←</button><div style="flex:1"><b>${t}</b><div class="muted small">Pytanie ${R.i+1} z ${R.qs.length}</div></div></div>
+  <div class="prog"><span style="width:${R.i/R.qs.length*100}%"></span></div>`;
+}
+function ask(){
+  const q=R.qs[R.i]; R.state='ask'; R.cur=null;
+  let body;
+  if(q.t==='ep'){
+    R.opts=mcOptions(q);
+    body=`<div class="qt"><span class="en">${esc(q.q)}</span> ${sayBtn(expand(q.q)[0])}</div><div class="opts">${R.opts.map((o,i)=>`<button class="opt" data-o="${i}">${esc(o)}</button>`).join('')}</div>`;
+  }else{
+    body=`<div class="qt">${q.t==='pe'?esc(q.q):q.q}</div>${q.chip?`<div class="chip">${esc(q.chip)}</div>`:''}
+    <form id="f" autocomplete="off"><input class="tin" id="in" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="wpisz po angielsku">
+    <div class="row" style="margin-top:10px"><button class="btn primary" style="flex:1" id="go">Sprawdź</button><button type="button" class="btn" id="idk">Nie wiem</button></div></form>`;
+  }
+  app.innerHTML=head()+`<div class="q" id="card"><div class="qlab"><span>${q.lab}</span><span class="dots" title="postęp">${dots(q.id)}</span></div>${body}<div id="fb"></div></div>`;
+  document.getElementById('back').onclick=()=>{if(R.res.length&&!confirm('Przerwać rundę? Odpowiedzi już się zapisały.'))return;home();};
+  if(q.t==='ep'){
+    app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(R.state!=='ask')return;answerMc(+b.dataset.o);});
+  }else{
+    const f=document.getElementById('f'), inp=document.getElementById('in');
+    f.onsubmit=e=>{e.preventDefault(); if(R.state==='fb'){next();return;} answerTxt(inp.value);};
+    document.getElementById('idk').onclick=()=>{if(R.state==='fb'){next();return;}answerTxt('',true);};
+    inp.focus();
+  }
+}
+function record(q,ok,given){
+  const s=Object.assign({s:0,n:0,w:0,lw:0},P.q[q.id]);
+  s.n++; if(ok){s.s++;s.lw=0;}else{s.s=0;s.w++;s.lw=1;}
+  P.q[q.id]=s; save();
+  R.res.push({q,ok,given});
+}
+function feedback(q,ok,html,cls){
+  R.state='fb';
+  document.getElementById('card').classList.add(ok?'ok':'bad');
+  const fb=document.getElementById('fb');
+  fb.innerHTML=`<div class="why ${cls}">${html}</div><button class="btn primary wide" id="nx" style="margin-top:12px">${R.i+1<R.qs.length?'Dalej →':'Wynik rundy'}</button>`;
+  document.getElementById('nx').onclick=e=>{e.preventDefault();next();};
+  app.querySelector('.dots').textContent=dots(q.id);
+}
+function answerMc(i){
+  const q=R.qs[R.i], ok=R.opts[i]===q.ans;
+  record(q,ok,R.opts[i]);
+  app.querySelectorAll('[data-o]').forEach((b,j)=>{b.disabled=true;if(R.opts[j]===q.ans)b.classList.add('ok');else if(j===i)b.classList.add('no');});
+  const en=expand(q.q)[0];
+  feedback(q,ok,`<div class="h">${ok?'✔ Dobrze!':'✘ Źle'}</div><div class="w"><span class="ans">${esc(q.q)}</span> ${sayBtn(en)} = ${esc(q.ans)}</div>`,ok?'ok':'bad');
+  document.getElementById('nx').focus();
+}
+function answerTxt(raw,idk){
+  const q=R.qs[R.i], inp=document.getElementById('in');
+  let r=idk?{ok:false}:check(q,raw);
+  if(!r){inp.focus();return;}
+  record(q,r.ok,idk?'(nie wiem)':raw.trim());
+  inp.readOnly=true; inp.classList.add(r.ok?'ok':'bad');
+  document.getElementById('go').textContent=R.i+1<R.qs.length?'Dalej →':'Wynik rundy';
+  document.getElementById('idk').style.display='none';
+  const sayT=N(q.acc[0]);
+  let h=`<div class="h">${r.ok?'✔ Dobrze!':r.almost?'≈ Prawie…':'✘ Źle'}</div>`;
+  if(r.msg) h+=`<div class="w">${r.msg}</div>`;
+  h+=`<div class="w">${r.ok?'':'Poprawnie: '}<span class="ans">${esc(q.show)}</span> ${sayBtn(sayT)}${q.t==='pe'?` = ${esc(q.q)}`:''}</div>`;
+  if(r.note) h+=`<div class="w">${r.note}</div>`;
+  if(q.note) h+=`<div class="w">💡 ${esc(q.note)}</div>`;
+  feedback(q,r.ok,h,r.ok?'ok':r.almost?'almost':'bad');
+  document.getElementById('nx').style.display='none'; // w formularzu „Sprawdź” zmienia się w „Dalej” (Enter też działa)
+  inp.focus();
+}
+function next(){R.i++; if(R.i<R.qs.length) ask(); else end();}
+function end(){
+  P.rounds++; save();
+  const ok=R.res.filter(r=>r.ok).length, n=R.res.length, bad=R.res.filter(r=>!r.ok);
+  const s=stats(Q.filter(filt(R.g)));
+  const label=R.g==='all'?'wszystko':CATS[R.g][1];
+  let h=`<div class="top"><button class="back" id="back" aria-label="Menu">←</button><b>Koniec rundy</b></div>
+  <div class="card" style="text-align:center"><div class="score">${ok}/${n}</div><p class="muted" style="margin:8px 0 0">${ok===n?'Bez błędu! 🎉':bad.length===1?'Jeden błąd – wróci w następnej rundzie.':`Błędy (${bad.length}) wrócą w następnych rundach.`}</p>
+  <p style="margin:10px 0 0"><b>${label}: opanowane ${s.m} z ${s.n}</b></p><div class="bar"><span style="width:${s.m/s.n*100}%"></span></div>
+  ${s.m===s.n?'<p style="margin:10px 0 0"><b>✅ Ta część opanowana w całości!</b></p>':''}</div>`;
+  if(bad.length){
+    h+=`<div class="card"><b>Pomyłki – zapamiętaj:</b>${bad.map(r=>{const q=r.q;
+      const ask=q.t==='ep'?`<span class="en">${esc(q.q)}</span>`:q.t==='pe'?esc(q.q):q.q.replace(/<b>_____<\/b>/,'___');
+      const good=q.t==='ep'?q.ans:q.show;
+      return `<div class="err">${ask}<br><span class="you">${esc(r.given)}</span> → <span class="good">${esc(good)}</span></div>`;}).join('')}</div>`;
+  }
+  h+=`<button class="btn primary wide" id="again">▶ Następna runda</button><div style="height:10px"></div><button class="btn wide" id="menu">Menu</button>`;
+  app.innerHTML=h; scrollTo(0,0);
+  const g=R.g;
+  document.getElementById('again').onclick=()=>start(g);
+  document.getElementById('menu').onclick=home;
+  document.getElementById('back').onclick=home;
+}
+function list(){
+  let h=`<div class="top"><button class="back" id="back" aria-label="Menu">←</button><b>Lista słówek</b></div>
+  <p class="small muted">●● przy słówku = opanowane oba kierunki (wpisywanie i znaczenie).</p>`;
+  for(const c in CATS){ if(c==='pulapki')continue;
+    h+=`<h2>${CATS[c][0]} ${CATS[c][1]}</h2><div class="card" style="padding:8px 12px"><table class="list">`;
+    WORDS.filter(w=>w.cat===c).forEach(w=>{
+      const ids=['pe:'+w.key].concat(w.o.noEp?[]:['ep:'+w.key]);
+      const m=ids.every(mastered), e=ids.some(id=>st(id).lw);
+      h+=`<tr><td>${esc(w.en)} ${sayBtn(w.key)}</td><td>${esc(w.pl)} <span class="st">${m?'✅':e?'❗':''}</span></td></tr>`;
+    });
+    h+=`</table></div>`;
+  }
+  app.innerHTML=h; scrollTo(0,0);
+  document.getElementById('back').onclick=home;
+}
+home();
+</script>
+<script src="../nav.js" defer></script>
+<script src="../learn.js" defer></script>
+</body>
+</html>

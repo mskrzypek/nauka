@@ -516,6 +516,18 @@
       ],
       "added": "2026-12-08",
       "desc": "Kartkówka: podróże i instrumenty"
+    },
+    {
+      "id": "angielski-unit10-sport",
+      "file": "apps/angielski-unit10-sport.html",
+      "title": "Angielski – Unit 10 Sport (sprawdzian)",
+      "emoji": "⚽",
+      "subject": "angielski",
+      "kids": [
+        "wiktor"
+      ],
+      "added": "2026-12-10",
+      "desc": "Słówka Unit 10 z wpisywaniem i pułapkami"
     }
   ]
 }
